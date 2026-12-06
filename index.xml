@@ -6,7 +6,25 @@
     <description>Recent content on Sky Blog</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 29 Aug 2026 12:23:51 +0800</lastBuildDate><atom:link href="https://hanksky12.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 06 Dec 2026 10:30:00 +0800</lastBuildDate><atom:link href="https://hanksky12.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>高效能Go程式設計(Efficient Go) 讀書心得</title>
+      <link>https://hanksky12.github.io/posts/2026_12_06_efficient_go/</link>
+      <pubDate>Sun, 06 Dec 2026 10:30:00 +0800</pubDate>
+      
+      <guid>https://hanksky12.github.io/posts/2026_12_06_efficient_go/</guid>
+      <description>緣起 因我買紙本書作筆記，但沒空慢慢打成電子檔，讓ai整理出O&amp;rsquo;Reilly 的《高效能Go</description>
+    </item>
+    
+    <item>
+      <title>縮減機器實戰：分散式圖片服務的記憶體優化心得</title>
+      <link>https://hanksky12.github.io/posts/2026_12_06_reduce_server_memory/</link>
+      <pubDate>Sun, 06 Dec 2026 10:00:00 +0800</pubDate>
+      
+      <guid>https://hanksky12.github.io/posts/2026_12_06_reduce_server_memory/</guid>
+      <description>此篇從個人工作筆記 with ai整理輸出 緣起 工作上自己的圖片相關專案，架構是爬蟲抓資料、製圖服務產圖、再上傳</description>
+    </item>
+    
     <item>
       <title>AI_Impact</title>
       <link>https://hanksky12.github.io/posts/2026_08_29_ai_impact/</link>
