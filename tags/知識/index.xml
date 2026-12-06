@@ -26,6 +26,15 @@
     </item>
     
     <item>
+      <title>用pprof找出全局鎖：遊戲測試機器人執行時間優化心得</title>
+      <link>https://hanksky12.github.io/posts/2026_12_06_game_bot_optimization/</link>
+      <pubDate>Sun, 06 Dec 2026 09:30:00 +0800</pubDate>
+      
+      <guid>https://hanksky12.github.io/posts/2026_12_06_game_bot_optimization/</guid>
+      <description>此篇從個人工作筆記 with ai整理輸出 緣起 在遊戲組協助開發時，負責遊戲數值設計的pm反應，用機器人大量測試</description>
+    </item>
+    
+    <item>
       <title>WebSocket</title>
       <link>https://hanksky12.github.io/posts/2026_08_29_websocket2/</link>
       <pubDate>Sat, 29 Aug 2026 11:23:51 +0800</pubDate>
