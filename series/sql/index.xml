@@ -13,7 +13,7 @@
       <pubDate>Sun, 12 Apr 2026 04:23:51 +0800</pubDate>
       
       <guid>https://hanksky12.github.io/posts/2026-04-12_tx_snapshot/</guid>
-      <description>此篇討論Mysql和PostgreSQL的快照機制 MVCC (Multi-Version Concurrency Control) 多版本併發控制，核心在於使用版本來代替鎖來</description>
+      <description>此篇討論Mysql和PostgreSQL的快照機制 MVCC (Multi-Version Concurrency Control) 多版本併發控制，核心在於使用版本讓「讀」與</description>
     </item>
     
     <item>
